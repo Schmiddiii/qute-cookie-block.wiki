@@ -13,12 +13,12 @@ The simple way to create blockers is by using a [xml](https://en.wikipedia.org/w
 Lets say you want to block the cookies on [example.com](example.com).
 You will need to create the file `example.com.xml` in the `cookie-blockers` folder with the following content:
 
-`
+``` xml
 <?xml version="1.0" encoding="utf-8"?>
 <block>
   <click element="<selector>"/>
 </block>
-`
+```
 
 Please replace `<selector>` with the selector you copied in the previous part.
 
