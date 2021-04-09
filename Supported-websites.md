@@ -15,6 +15,13 @@ Working:
 - www.steampoowered.com
 - www.foxnews.com (can only close banner)
 - www.aol.com
+- www.roblox.com
+- www.paypal.com
+- www.genius.com
+- www.medicalnewstoday.com
+- www.investopedia.com
+- www.spotify.com
+- www.msn.com
 
 Currently not working:
 - www.instagram.com (You can only accept?)
