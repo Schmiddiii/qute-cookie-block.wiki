@@ -1,30 +1,31 @@
 Working: 
-- www.reddit.com
-- www.fandom.com
-- www.youtube.com
+- www.aol.com
 - www.ebay.com
+- www.espn.com
 - www.etsy.com
+- www.fandom.com
+- www.foxnews.com (can only close banner)
+- www.genius.com
 - www.google.com
 - www.healthline.com
 - www.indeed.com
-- www.linkedin.com
-- www.netflix.com (Workaround only)
-- www.yahoo.com
-- www.microsoft.com
-- www.espn.com
-- www.steampoowered.com
-- www.foxnews.com (can only close banner)
-- www.aol.com
-- www.roblox.com
-- www.paypal.com
-- www.genius.com
-- www.medicalnewstoday.com
 - www.investopedia.com
-- www.spotify.com
+- www.linkedin.com
+- www.medicalnewstoday.com
+- www.microsoft.com
 - www.msn.com
+- www.netflix.com (Workaround only)
+- www.paypal.com
+- www.reddit.com
+- www.roblox.com
+- www.spotify.com
+- www.steampoowered.com
+- www.yahoo.com
+- www.youtube.com
+
 
 Currently not working:
 - www.instagram.com (You can only accept?)
+- www.nytimes.com (No idea why)
 - www.twitter.com (You can not accept or decline?)
 - www.webmd.com (No idea why)
-- www.nytimes.com (No idea why)
