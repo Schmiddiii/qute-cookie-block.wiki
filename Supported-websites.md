@@ -10,8 +10,14 @@ Working:
 - www.linkedin.com
 - www.netflix.com (Workaround only)
 - www.yahoo.com
+- www.microsoft.com
+- www.espn.com
+- www.steampoowered.com
+- www.foxnews.com (can only close banner)
+- www.aol.com
 
 Currently not working:
 - www.instagram.com (You can only accept?)
 - www.twitter.com (You can not accept or decline?)
 - www.webmd.com (No idea why)
+- www.nytimes.com (No idea why)
