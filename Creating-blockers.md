@@ -26,6 +26,11 @@ Sometimes you might need to click many buttons in succession.
 To do that you will have to copy the line containing `<click element=...\>` as often as you need.
 Replace the `<selector>` with the selector for the next button to press.
 
+If the website needs to load content after clicking a button, insert a `<wait/>` before the next command.
+This tag can also have a optional argument `time`. 
+This argument indicates the number of milliseconds to wait and defaults to `500`.
+This argument must be a whole natural number.
+
 Don't forget to run `make.sh` or copy the `cookie-blockers` folder to the qutebrowser user data directory.
 
 # The complex way
