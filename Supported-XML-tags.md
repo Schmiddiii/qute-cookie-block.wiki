@@ -41,3 +41,22 @@ The javascript code to execute.
 ``` xml
 <js source="alert('Hi')"/>
 ```
+
+# `debug`
+Debug prints using qutebrowsers `message-error`, `message-info` or `message-warning`.
+This is mainly usefull after waiting to check when the waiting is over and whether you have waited long enought.
+
+## Optional argument: `type`
+The type of the message.
+This can be one of `error`, `info` or `warning`.
+This will be `info` by default.
+
+## Optional argument: `msg`
+The message to send.
+This is "Debug" by default.
+
+## Examples
+``` xml
+<debug/>                                  <!-- Prints "Debug" using message-info -->
+<debug type="error"/>                     <!-- Prints "Debug" using message-error -->
+<debug type="warning" msg="Hello World"/> <!-- Prints "Hello World" using message-warning -->
