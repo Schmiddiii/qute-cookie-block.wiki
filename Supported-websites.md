@@ -19,10 +19,15 @@ Working:
 - www.reddit.com
 - www.roblox.com
 - www.spotify.com
+- www.stackoverflow.com
 - www.steampoowered.com
 - www.yahoo.com
 - www.youtube.com
 
+Many more. Following cookie banner providers are supported:
+- OneTrust
+- CookieNotice
+- Hu-Manity
 
 Currently not working:
 - www.instagram.com (You can only accept?)
