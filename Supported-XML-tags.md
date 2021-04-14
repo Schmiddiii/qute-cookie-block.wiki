@@ -14,6 +14,19 @@ For more information check the [creating blockers](https://github.com/Schmiddiii
 <click element="body > div > button"/>
 <click element="#SHORTCUT_FOCUSABLE_DIV > div:nth-child(6) > div._3q-XSJ2vokDQrvdG6mR__k > section > div > section > section > form:nth-child(1) > button"/>
 ```
+# `remove`
+Removes the given element from the dom.
+This is done by running the javascript code `document.querySelector("element").remove()` using qutebrowsers `jseval`.
+
+## Required argument: `element`
+The selector of the element to remove.
+For more information, check the `click`-tag.
+
+## Examples
+``` xml
+<remove element="body > div > button"/>
+<remove element="#SHORTCUT_FOCUSABLE_DIV > div:nth-child(6) > div._3q-XSJ2vokDQrvdG6mR__k > section > div > section > section > form:nth-child(1) > button"/>
+```
 
 # `wait`
 Wait the given amount of time.
