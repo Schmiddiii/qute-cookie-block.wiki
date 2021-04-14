@@ -21,6 +21,7 @@ Working:
 - www.spotify.com
 - www.stackoverflow.com
 - www.steampoowered.com
+- www.webmd.com
 - www.yahoo.com
 - www.youtube.com
 
@@ -33,4 +34,3 @@ Currently not working:
 - www.instagram.com (You can only accept?)
 - www.nytimes.com (No idea why)
 - www.twitter.com (You can not accept or decline?)
-- www.webmd.com (No idea why)
