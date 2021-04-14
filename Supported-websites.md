@@ -29,6 +29,7 @@ Many more. Following cookie banner providers are supported:
 - OneTrust
 - CookieNotice
 - Hu-Manity
+- TrustArc/TRUSTe
 
 Currently not working:
 - www.instagram.com (You can only accept?)
