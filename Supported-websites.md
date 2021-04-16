@@ -31,7 +31,10 @@ Many more. Following cookie banner providers are supported:
 - Hu-Manity
 - TrustArc/TRUSTe
 
-Currently not working:
-- www.instagram.com (You can only accept?)
-- www.nytimes.com (No idea why)
-- www.twitter.com (You can not accept or decline?)
+If you include a blocklist (see [README](https://github.com/Schmiddiii/qute-cookie-block)), many more websites will be blocked.
+Note that blocking using a blocklist is not as good as native blocking. 
+The blocklist will only remove the element from the website, after a reload it will pop up again.
+Furthermore such blocking may not remove dimming from the background. 
+This heavily depends on the blocklist.
+
+The usage of a blocklist is heavily recommendet.
