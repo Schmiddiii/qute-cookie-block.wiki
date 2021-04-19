@@ -5,6 +5,7 @@ Working:
 - www.etsy.com
 - www.fandom.com
 - www.foxnews.com (can only close banner)
+- www.geeksforgeeks.org
 - www.genius.com
 - www.google.com
 - www.healthline.com
@@ -30,6 +31,7 @@ Many more. Following cookie banner providers are supported:
 - CookieNotice
 - Hu-Manity
 - TrustArc/TRUSTe
+- Fc 
 
 If you include a blocklist (see [README](https://github.com/Schmiddiii/qute-cookie-block)), many more websites will be blocked.
 Note that blocking using a blocklist is not as good as native blocking. 
